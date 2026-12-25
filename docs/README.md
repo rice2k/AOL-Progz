@@ -4,6 +4,7 @@ This folder is the GitHub-readable documentation layer for the AOL Progz archive
 
 ## Start Here
 
+- [Historical AIM client and add-on research](sources/aim-client-history.md) — dated reviews, historical homepages, evidence confidence and research log.
 - [Generated documentation hub](generated/README.md)
 - [All applications](generated/applications/all-applications.md)
 - [Master progs table](generated/applications/all-progs-master.md)
