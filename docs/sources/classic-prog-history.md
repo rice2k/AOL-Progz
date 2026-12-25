@@ -49,6 +49,28 @@ Reviewed 2026-12-25. Informational articles and retrospective accounts only. No 
 - **H6** — Klint Finley, GitHub ReadME Project, [What hacking AOL taught a generation of programmers](https://github.com/readme/featured/aol-programming-culture), 2022. Interview-based historical context for the wider scene, not proof of these specific program credits.
 - **R1** — Four generated catalog records listed above, main branch, reviewed 2026-12-25. Existing metadata, not independent evidence.
 
+## AOHell: early prog scene antecedent
+
+Record: prog-0128-aohell-95-v3-0 (AOHell 95 v3.0). The generated catalog lists Da Chronic as a weak catalog-only credit, AOL 2.5 as its original bucket and VB3 as its reported compiler metadata. The following evidence supports family-level authorship, not authentication of the cataloged package or its exact build.
+
+| Date | Historical finding | Evidence confidence |
+| --- | --- | --- |
+| November 1994 | Initial public release reported by a 2025 retrospective interview; creator recalls releasing version 1 beta 1 himself before collaborating with Rizzer | Medium-high, retrospective [H7] |
+| April 21, 1995 | Boston Globe reporting documents the program and quotes its author discussing version 2.0 and a forthcoming 3.0 | High for contemporary version references; not proof of 3.0 availability [H8] |
+| July 1, 1995 | WIRED identifies Da Chronic as the creator and reports AOL's account enforcement response | High for contemporary attribution [H9] |
+| September 7, 1995 | San Francisco Examiner reports AOL security changes in response to the program | High for reported response, not complete effectiveness [H10] |
+
+The 2022 interview-based scene history already cited as H6 identifies Koceilah Rekouche (Da Chronic / DaChronic), The Rizzer and The Squirrel as contributors to the early project. H7 adds a useful distinction between the first solo beta and later collaboration. AOHell was an early Windows AOL utility suite associated with harassment and fraud as well as the emergence of a community of amateur programmers. It is a historical antecedent to later suites, not evidence of direct code lineage to Rampage or Methodus.
+
+### Additional informational sources
+
+Accessed via public search 2026-12-25. No independent archive snapshots verified.
+
+- **H7** — Fast Company, [The AOL hacking tool that invented phishing and inspired a generation](https://www.fastcompany.com/91356468/how-aohell-presaged-the-age-of-computer-insecurity), 2025. Retrospective creator interview; no operational passages reproduced.
+- **H8** — Simson L. Garfinkel, *Illegal program troubles America Online*, Boston Globe, April 21, 1995; authorized republication in [RISKS Digest 17.10](https://catless.ncl.ac.uk/risks/17/10), April 28, 1995. Contemporary reporting; republication is not an archived snapshot of the original newspaper.
+- **H9** — Simson L. Garfinkel, [AOHell](https://www.wired.com/1995/07/aohell/), WIRED, July 1, 1995. Contemporary reporting.
+- **H10** — Tom Abate, [America Online logs off hackers](https://www.sfgate.com/business/article/America-Online-logs-off-hackers-3309625.php), September 7, 1995. Contemporary reporting of platform response.
+
 ## Research log — 2026-12-25
 
 - Reused open draft PR #1; inspected the existing AIM research supplement, documentation index, archive safety policy, Methodus source report and four target program records.
@@ -64,3 +86,10 @@ Reviewed 2026-12-25. Informational articles and retrospective accounts only. No 
 - The caption also associates the historical name Methodus2000 with the suite. No historical domain ownership, current endpoint or archived capture was verified. The media page was not linked or played because its operational content was not assessed; source title and publication date are retained for provenance.
 - The 2.0 caption strengthens the earlier ChiefDreegFleer lead [H4] but does not establish Jump0ffabuilding's role or resolve the 3.0 dll catalog credit. Keep the version records separate. Rechecked [H5] and [H6]; their existing cultural-context findings were not duplicated.
 - Changed only this manual supplement. No generated catalog changes, screenshots, downloads or website build. Next: seek independent non-operational period credits for Methodus and Rampage; rotate to AOHell's historical authorship and community context if no new evidence emerges.
+
+### 2026-12-25 — AOHell family chronology
+
+- Reviewed README, safety policy, research queue, data directory listing, classic prog research log, recent commits, open PR #1 and generated AOHell record. Rotated to the early scene antecedent identified in the previous pass.
+- Added four dated milestones and four informational sources; reused H6 rather than duplicating it. Family-level Da Chronic attribution corroborated, with collaboration chronology distinguished from the first beta. Exact 3.0 release and catalog package identity remain unresolved.
+- Changed only this manual supplement. No generated records, binaries, screenshots, download links or main-branch changes. No archive snapshot verification or site build performed.
+- Next: return to Rampage/Methodus version-specific credits or rotate to another late-1990s suite with independently documented historical evidence.
