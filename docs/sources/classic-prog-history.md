@@ -109,3 +109,20 @@ Rechecked 2026-12-25. The existing H6 source (Klint Finley, *What hacking AOL ta
 - Inspected README and safety policy excerpts, priority queue, data directory, open draft PR #1, classic prog research log and three generated record metadata excerpts on main.
 - Rechecked H6 through public search and extracted a previously undocumented contributor recollection. Reused the existing citation rather than adding a duplicate source. No exact dates or version-specific authorship promoted.
 - Changed only this manual supplement. No binaries, operational links, generated records or images added. Archive snapshots and website build not verified. Next: seek independent non-operational period credits for FateX and clarify whether Fate 0 is related; return to Rampage and Methodus as evidence permits.
+
+
+## Gothic Nightmares: retrospective identity lead
+
+The generated record prog-0860-gothic is labeled GOTHIC, credits masta at catalog-only confidence, and is assigned to the AOL 4.0 bucket. Its category and exact version remain unknown. A public recollection dated April 12, 2022 explicitly associates Gothic Nightmares with Masta and recalls its musical introduction [H11]. A separate February–April 2024 discussion recalls the same program's gothic castle loading artwork and startup audio [H12]. These accounts support the candidate expanded name and historical interface style, but do not authenticate the specific catalog package. Keep the original catalog label and weak credit unchanged pending period documentation.
+
+H12 also contains a July 11, 2025 recollection crediting FateX to Magus and Fungi, consistent with the existing catalog spelling MaGuS & FuNGii. This is retrospective corroboration at family level, not proof of version-specific authorship. No release dates, precise client compatibility or direct relationship between these suites established.
+
+- **H11** — Hacker News, *What hacking AOL taught a generation of programmers*, comment by notadev, April 12, 2022. Accessed via public search December 25, 2026. Original discussion: https://news.ycombinator.com/item?id=31001916 . First-person retrospective, medium confidence for reported name and alias, low for package identity.
+- **H12** — Reddit, *Anyone Remember AOL Punters, Warez and "Progs?"*, thread begun July 29, 2019; relevant comments February 25 and April 4, 2024, and July 11, 2025. Accessed via public search December 25, 2026. Source title and dates retained; direct thread link omitted because the discussion also includes a software acquisition lead. Independent community recollections, medium confidence for remembered presentation and low-to-medium for attribution. No archived snapshot verified.
+
+### 2026-12-25 — Gothic Nightmares identity and FateX corroboration
+
+- Reviewed main README, safety policy, priority queue, data directory listing, generated GOTHIC metadata, recent main commits, open PR #1 and this research log.
+- Added two distinct retrospective sources and a candidate identity for GOTHIC; recorded independent FateX family-credit corroboration without duplicating its existing profile or promoting uncertain metadata.
+- No period release documentation, original screenshots, image rights or verified archival snapshots found in this pass. No software links or files acquired. Changed only this manual supplement; no website build or generated data changes.
+- Next: seek period informational evidence of Gothic Nightmares version and authorship, and return to Rampage and Methodus chronology.
