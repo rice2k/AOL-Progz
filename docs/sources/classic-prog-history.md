@@ -93,3 +93,19 @@ Accessed via public search 2026-12-25. No independent archive snapshots verified
 - Added four dated milestones and four informational sources; reused H6 rather than duplicating it. Family-level Da Chronic attribution corroborated, with collaboration chronology distinguished from the first beta. Exact 3.0 release and catalog package identity remain unresolved.
 - Changed only this manual supplement. No generated records, binaries, screenshots, download links or main-branch changes. No archive snapshot verification or site build performed.
 - Next: return to Rampage/Methodus version-specific credits or rotate to another late-1990s suite with independently documented historical evidence.
+
+## FateX: participant recollection and catalog boundaries
+
+Rechecked 2026-12-25. The existing H6 source (Klint Finley, *What hacking AOL taught a generation of programmers*, April 12, 2022) includes a firsthand retrospective interview with Blake Self. Self recalls discovering FateX as a teenager and contributing code to a later unspecified version. This supports contributor attribution at family level, not original authorship, an exact release date, or any specific catalog package. The interview describes cosmetic customization alongside harmful behavior; its significance here is the transition from amateur experimentation to collaborative software development. No operational details are reproduced.
+
+| Catalog record | Existing evidence | Disposition |
+| --- | --- | --- |
+| prog-0761-fatex42 | MaGuS & FuNGii, catalog-only | Retain weak attribution; Self's recollection does not confirm or contradict these version-specific credits. Do not infer version 4.2 solely from the label. |
+| prog-0762-fatexs1 | Unknown author | Similar label is a research lead, not a confirmed version relationship. |
+| prog-0759-fate0 | Fate 0; unknown author | Keep separate; no independent evidence establishes a relationship to FateX. |
+
+### 2026-12-25 — FateX family review
+
+- Inspected README and safety policy excerpts, priority queue, data directory, open draft PR #1, classic prog research log and three generated record metadata excerpts on main.
+- Rechecked H6 through public search and extracted a previously undocumented contributor recollection. Reused the existing citation rather than adding a duplicate source. No exact dates or version-specific authorship promoted.
+- Changed only this manual supplement. No binaries, operational links, generated records or images added. Archive snapshots and website build not verified. Next: seek independent non-operational period credits for FateX and clarify whether Fate 0 is related; return to Rampage and Methodus as evidence permits.
