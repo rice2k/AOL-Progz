@@ -126,3 +126,19 @@ H12 also contains a July 11, 2025 recollection crediting FateX to Magus and Fung
 - Added two distinct retrospective sources and a candidate identity for GOTHIC; recorded independent FateX family-credit corroboration without duplicating its existing profile or promoting uncertain metadata.
 - No period release documentation, original screenshots, image rights or verified archival snapshots found in this pass. No software links or files acquired. Changed only this manual supplement; no website build or generated data changes.
 - Next: seek period informational evidence of Gothic Nightmares version and authorship, and return to Rampage and Methodus chronology.
+
+## Prophecy and PhrostByte: attribution review
+
+Reviewed 2026-12-25. Existing source H2 (Digital5k, *aol progz… a digital throw back to AOL, 1995*, 2013; public search rechecked today) recalls a Prophecy trilogy attributed to unab0mber. This is a participant's retrospective family-level attribution, medium confidence, not a version-specific credit or proof that the catalog's two similarly named records belong to that trilogy. The article also recalls Fate Zero as a distinct name, without establishing its relationship to FateX. No operational material reproduced.
+
+| Record | Current catalog evidence | Disposition |
+| --- | --- | --- |
+| prog-1513-prophecy2k | Author, AOL version and purpose unknown | Candidate Prophecy family association only; do not infer a 2000 release from the label. |
+| prog-1514-prophecy3 | Author, AOL version and purpose unknown | Candidate family association only; do not infer release order or confirmed trilogy membership. |
+| prog-1443-phrost | Phrost / PhrostByte; Progee credited by filename inference; AOL 4.0 bucket | Preserve medium-confidence catalog attribution; no independent creator or release evidence located. |
+
+### 2026-12-25 — Prophecy / PhrostByte review
+
+- Inspected README and priority queue excerpts, safety policy, data directory, three generated program metadata excerpts, recent main commits, open PR #1 and this manual supplement.
+- Public search returned H2 and H6, plus general AOL retrospectives; reused H2 for the previously undocumented Prophecy family attribution. No independent PhrostByte credit or exact release date established. No new source identifiers needed.
+- Changed only this manual supplement. No generated metadata, binaries, screenshots, operational links or archive captures added. Website build not performed. Next: seek independent period informational corroboration for Prophecy and PhrostByte, then return to Rampage and Methodus.
