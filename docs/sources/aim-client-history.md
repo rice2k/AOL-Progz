@@ -11,7 +11,7 @@ Research snapshot: 2026-12-25. This is a manually maintained historical suppleme
 | AIM+ | Third-party Windows AIM add-on | Version 1.0 reviewed December 14, 2001 [S6] | A free alternative in the same client-customization ecosystem. | High for version 1.0 and Big-O Software attribution; low for matching local catalog filenames |
 | Adium | Native Mac OS X messaging client | Version 1.5 released February 18, 2002 [S10, S11] | Adam Iser's customizable client; independent of official AIM client software. | High for release and attribution; catalog match unknown |
 | iChat / iChat AV | Apple AIM-compatible messaging client | Preview May 6, 2002 [S12]; Jaguar launch August 2002 [S13, S14]; AV public beta June 23, 2003 [S15] | Integrated desktop messaging, later voice and video. | High for dated milestones; catalog match unknown |
-| Gaim | Independent multi-network messaging client | Version 0.76 reviewed April 21, 2004 [S3] | Offered a separate client interface and support for multiple messaging networks. | High for reviewed version/date; local catalog relationship not established |
+| Gaim / Pidgin | Independent multi-network messaging client | Version 0.76 reviewed April 21, 2004 [S3]; renamed April 2007 [S16]; Pidgin 2.0 available May 3, 2007 [S18] | Offered a separate client interface and support for multiple messaging networks. | High for reviewed version/date; local catalog relationship not established |
 | Trillian | Independent multi-network messaging client | Trillian Pro 2.012 reviewed April 21, 2004 [S3] | Demonstrates the move toward consolidating multiple messaging services in one application. | High for reviewed version/date; local catalog relationship not established |
 
 AIM+ and DeadAIM were add-ons to the official client, not independent messaging services. Gaim and Trillian were separate clients. A date in a review establishes that the reviewed product existed by that date, not necessarily its initial release date.
@@ -104,6 +104,25 @@ All six informational sources were retrieved through public web search on 2026-1
 - **S14** — Apple, [Jaguar “Unleashed” at 10:20 p.m. Tonight](https://www.apple.com/newsroom/2002/08/23Jaguar-Unleashed-at-10-20-p-m-Tonight/), August 23, 2002. Primary retail launch announcement.
 - **S15** — Apple, [Apple Introduces iChat AV and iSight](https://www.apple.com/newsroom/2003/06/23Apple-Introduces-iChat-AV-and-iSight/), June 23, 2003. Primary public beta announcement.
 
+## Gaim to Pidgin: project identity and shared libraries
+
+Research pass: 2026-12-25. This extends the existing Gaim identity rather than adding a duplicate.
+
+| Date | Milestone | Evidence |
+| --- | --- | --- |
+| Before April 2007 | GTK+ AOL Instant Messenger renamed Gaim | Developer Luke Schierer credits Mark Spencer with the earlier rename [S16]. Exact launch date unverified. |
+| 2007-04-07 | Gaim renamed Pidgin, libgaim renamed libpurple, gaim-text renamed Finch | Project announcement following a signed settlement with AOL [S16]. |
+| 2007-04-08 | Adium relationship | Adium's project blog confirms its reliance on the shared messaging library [S17]. |
+| 2007-05-03 | Pidgin 2.0 | Contemporary review confirms final release availability and interviews project leader Sean Egan [S18]. |
+
+Pidgin and Gaim are successive names for the graphical client. Finch is the related text interface; libpurple is the shared library, not another alias for the client. Adium is a separate client using the library. The project announcement identifies pidgin.im as its new historical homepage, alongside the previously documented SourceForge address. Historical snapshots and current destination status remain unverified.
+
+Sources accessed via public search 2026-12-25:
+
+- **S16** — Luke Schierer, [text I'm posting to news](https://lists.pidgin.im/cabal/2007-April/000782.html), April 7, 2007. Primary project announcement.
+- **S17** — Adium project blog, [The Instant Messenger Formerly Known As Gaim](https://blog.adium.im/2007/04/), April 8, 2007. Primary account of library dependency.
+- **S18** — Ryan Paul, Ars Technica, [Pidgin 2.0](https://arstechnica.com/information-technology/2007/05/pidgin-2-0/), May 3, 2007. Contemporary review and developer interview.
+
 ## Research log
 
 ### 2026-12-25 — Client/add-on historical context and queue triage
@@ -132,3 +151,10 @@ All six informational sources were retrieved through public web search on 2026-1
 - No original software binaries, new historical homepage claims or verified archive captures added. Catalog matching and unresolved prog authorship remain open.
 - Changed only docs/sources/aim-client-history.md; no generated data or website build changed.
 - Next: document the transition from single-network to multi-network clients using dated contemporary sources; investigate safe informational sources for unresolved catalog records.
+
+### 2026-12-25 — Fourth pass: Gaim/Pidgin identity
+
+- Rechecked README, safety policy, priority queue, data directory, AIM enhancer inventory, research log and open PR/commits.
+- Added four historical milestones, three sources and one historical domain reference; distinguished aliases from related components.
+- No generated catalog records promoted; exact initial release, local catalog matching, archived snapshots and website build remain unverified.
+- Changed only this manual supplement on the existing draft PR branch. Next: Trillian and Fire period reviews.
