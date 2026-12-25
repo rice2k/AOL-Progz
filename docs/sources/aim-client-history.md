@@ -9,6 +9,8 @@ Research snapshot: 2026-12-25. This is a manually maintained historical suppleme
 | AOL Instant Messenger (AIM) | Official messaging client/service | May 1997 launch [S1]; Macintosh 2.01.664 reviewed May 1999 [S2]; original service ended December 15, 2017 [S4] | Made AOL-style personal messaging and presence information available beyond the subscription service; later client versions added group conversations and richer features. | High for dated milestones; not a complete release history |
 | DeadAIM | Third-party Windows AIM add-on | Discussed November 21, 2001 [S5]; version 1.02 reported May 12, 2002 [S7]; archive has a package labeled 4.1.1 [R1] | Part of an ecosystem focused on improving the official client's interface, including conversation organization. | High for product identity; medium for early version, alias and package label; exact launch date unverified |
 | AIM+ | Third-party Windows AIM add-on | Version 1.0 reviewed December 14, 2001 [S6] | A free alternative in the same client-customization ecosystem. | High for version 1.0 and Big-O Software attribution; low for matching local catalog filenames |
+| Adium | Native Mac OS X messaging client | Version 1.5 released February 18, 2002 [S10, S11] | Adam Iser's customizable client; independent of official AIM client software. | High for release and attribution; catalog match unknown |
+| iChat / iChat AV | Apple AIM-compatible messaging client | Preview May 6, 2002 [S12]; Jaguar launch August 2002 [S13, S14]; AV public beta June 23, 2003 [S15] | Integrated desktop messaging, later voice and video. | High for dated milestones; catalog match unknown |
 | Gaim | Independent multi-network messaging client | Version 0.76 reviewed April 21, 2004 [S3] | Offered a separate client interface and support for multiple messaging networks. | High for reviewed version/date; local catalog relationship not established |
 | Trillian | Independent multi-network messaging client | Trillian Pro 2.012 reviewed April 21, 2004 [S3] | Demonstrates the move toward consolidating multiple messaging services in one application. | High for reviewed version/date; local catalog relationship not established |
 
@@ -76,6 +78,32 @@ Reviewed 2026-12-25. No archived snapshot independently verified.
 - **S8** — The URI! Zone, [Archived Blog Posts (March 2003)](https://www.urizone.net/blog.uri?date=0303), March 10, 2003 entry. Contemporary user account.
 - **S9** — Wikipedia, [DeadAIM](https://en.wikipedia.org/wiki/DeadAIM), undated retrospective entry. Secondary attribution lead only; not evidence for an exact release or acquisition date.
 
+## Macintosh AIM client milestones
+
+Third research pass, 2026-12-25. This section separates announcement, public availability and beta milestones, rather than treating every dated source as a final release.
+
+| Date | Program | Event | Attribution and evidence |
+| --- | --- | --- | --- |
+| 2002-02-18 | Adium 1.5 | Final version 1.5 released | Adam Iser; contemporary Macworld report [S10]. High confidence. |
+| 2002-02-20 | Adium 1.5 | Independent review | PowerPage corroborates Iser's authorship and references earlier version 1.4 [S11]. High confidence for the reviewed product; 1.4 release date remains unknown. |
+| 2002-05-06 | iChat | Developer preview announced | Apple developed the AIM-compatible client in cooperation with AOL [S12]. High confidence, primary source. |
+| 2002-07-17 | iChat | Announced as a feature of Mac OS X 10.2 Jaguar | Apple announced general availability for August 24 [S13]. High confidence, primary source. |
+| 2002-08-23/24 | iChat | Jaguar retail launch | Apple announced US evening retail availability on August 23, followed by the scheduled August 24 launch [S14, S13]. High confidence; standalone iChat release not claimed. |
+| 2003-06-23 | iChat AV | Public beta for Jaguar; planned inclusion in Panther | Apple introduced audio and video conferencing [S15]. High confidence, primary source; final release not inferred from beta. |
+
+Adium was a separate native Mac OS X client; its period reviews emphasize customizable conversation presentation and a tabbed interface. iChat was an Apple-developed AIM-compatible client that integrated messaging with the Mac desktop and added graphical conversation presentation. iChat AV expanded this model to voice and video. These are client-history records, not verified matches to a particular recovered program package. Do not increment the generated program count based on this supplement.
+
+### Source references
+
+All six informational sources were retrieved through public web search on 2026-12-25. Original publication URLs are given below; independent archived snapshots were not verified.
+
+- **S10** — Macworld, [Adium 1.5 released, AIM client for OS X](https://www.macworld.com/article/152781/adium.html), February 18, 2002. Contemporary release reporting and creator attribution.
+- **S11** — O'Grady's PowerPage, [Adium 1.5 Final is Here, Ultimate AIM Client](https://www.powerpage.org/adium-15-final-is-here-ultimate-aim-client/), February 20, 2002. Independent contemporary review.
+- **S12** — Apple, [Apple Previews iChat Instant Messaging for Mac OS X](https://www.apple.com/newsroom/2002/05/06Apple-Previews-iChat-Instant-Messaging-for-Mac-OS-X/), May 6, 2002. Primary announcement.
+- **S13** — Apple, [Apple Introduces “Jaguar,” the Next Major Release of Mac OS X](https://www.apple.com/newsroom/2002/07/17Apple-Introduces-Jaguar-the-Next-Major-Release-of-Mac-OS-X/), July 17, 2002. Primary product announcement and planned availability.
+- **S14** — Apple, [Jaguar “Unleashed” at 10:20 p.m. Tonight](https://www.apple.com/newsroom/2002/08/23Jaguar-Unleashed-at-10-20-p-m-Tonight/), August 23, 2002. Primary retail launch announcement.
+- **S15** — Apple, [Apple Introduces iChat AV and iSight](https://www.apple.com/newsroom/2003/06/23Apple-Introduces-iChat-AV-and-iSight/), June 23, 2003. Primary public beta announcement.
+
 ## Research log
 
 ### 2026-12-25 — Client/add-on historical context and queue triage
@@ -95,3 +123,12 @@ Reviewed 2026-12-25. No archived snapshot independently verified.
 - Direct access to the publisher's version-history page failed. Archived snapshots, complete release history, rights-transfer claims, and the three unresolved catalog records remain open.
 - Changed only this manual Markdown supplement. No generated files, binaries, or main-branch changes.
 - Next: seek independently documented benign client and interface history, and verify publisher release notes where accessible.
+
+### 2026-12-25 — Third pass: Macintosh client history
+
+- Inspected open PR #1 and its current research document; reused existing branch.
+- Added two client families, six dated milestones and six distinct informational references (four primary Apple announcements and two period reviews).
+- Separated previews, product availability and beta releases; no exact final iChat AV version number asserted from the beta announcement.
+- No original software binaries, new historical homepage claims or verified archive captures added. Catalog matching and unresolved prog authorship remain open.
+- Changed only docs/sources/aim-client-history.md; no generated data or website build changed.
+- Next: document the transition from single-network to multi-network clients using dated contemporary sources; investigate safe informational sources for unresolved catalog records.
