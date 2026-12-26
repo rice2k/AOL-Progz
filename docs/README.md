@@ -4,6 +4,8 @@ This folder is the GitHub-readable documentation layer for the AOL Progz archive
 
 ## Start Here
 
+- [Classic AOL prog history: Rampage and Methodus](sources/classic-prog-history.md) — creator evidence, version identities, historical chronology and unresolved claims.
+- [Historical AIM client and add-on research](sources/aim-client-history.md) — dated reviews, historical homepages, evidence confidence and research log.
 - [Generated documentation hub](generated/README.md)
 - [All applications](generated/applications/all-applications.md)
 - [Master progs table](generated/applications/all-progs-master.md)
