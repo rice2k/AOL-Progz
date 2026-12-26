@@ -142,3 +142,22 @@ Reviewed 2026-12-25. Existing source H2 (Digital5k, *aol progz… a digital thro
 - Inspected README and priority queue excerpts, safety policy, data directory, three generated program metadata excerpts, recent main commits, open PR #1 and this manual supplement.
 - Public search returned H2 and H6, plus general AOL retrospectives; reused H2 for the previously undocumented Prophecy family attribution. No independent PhrostByte credit or exact release date established. No new source identifiers needed.
 - Changed only this manual supplement. No generated metadata, binaries, screenshots, operational links or archive captures added. Website build not performed. Next: seek independent period informational corroboration for Prophecy and PhrostByte, then return to Rampage and Methodus.
+
+## Toad: retrospective version-name evidence
+
+A January 7, 2008 comment by Awesome AnDrEw on PatorJK's blog recalls Toad 1.3 and Toad2000 Beta as inspirations for learning programming, and reports retaining both until late 2004 [H13]. This is firsthand retrospective evidence for the remembered names and existence by late 2004, not a release date, author credit, or confirmed compatibility. The surrounding discussion recalls AOL 4.0 culture but does not establish compatibility for either build.
+
+| Catalog record | Existing metadata | Disposition |
+| --- | --- | --- |
+| prog-1919-toad | Unknown author; AOL 4.0 bucket; 22 B reported size | Family candidate only; size anomaly is not evidence of an intact program. |
+| prog-1920-toad13 | Unknown author; AIM platform label; mixed/unknown version; 22 B reported size | Candidate match to remembered Toad 1.3; platform and package identity unresolved. |
+| prog-1921-toadv2b2 | Unknown author; AIM platform label; AOL 4.0 bucket | Do not equate with Toad2000 Beta without independent evidence. |
+
+H13 also includes a January 17, 2008 recollection of Prophecy 3 as a memorable production. This corroborates the remembered name, not the creator attribution or exact version chronology in the preceding Prophecy section.
+
+- **H13** — PatorJK, *Three Things to Say*, January 6, 2008; comments January 7 and 17, 2008. Accessed December 26, 2026 via public search. https://patorjk.com/blog/2008/01/06/three-things-to-say/ . Medium confidence for firsthand recollections; no archive snapshot verified. Historical discussion only; no linked software resources followed.
+
+### 2026-12-26 — Toad and Prophecy review
+
+- Inspected research-branch README, safety policy and this supplement, main priority queue excerpt, archive layout documentation, three Toad record metadata excerpts, Prophecy 3 record excerpt, recent main commits and open draft PR #1. Public Rampage search returned unrelated or unsuitable material; no new Rampage or Methodus credit promoted.
+- Added H13 and three record-level assessments; no creator or release dates established. Changed only this manual supplement; no generated metadata, binaries, images or operational links added. Website build not performed. Next: independent period evidence for Toad and Methodus version relationships.
