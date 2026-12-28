@@ -4,6 +4,8 @@ This folder is the GitHub-readable documentation layer for the AOL Progz archive
 
 ## Start Here
 
+- [Rampage Toolz 2.0 historical profile](sources/rampage-2-profile.md) — version identity, attribution boundaries and unresolved fields.
+
 - [HaVoK historical profile](sources/havok-profile.md) — retrospective release chronology, artwork attribution and unresolved catalog identity.
 - [FireToolz historical profile](sources/firetoolz-profile.md) — candidate developer attribution, dated recollections and unresolved catalog identity.
 - [Methodus Toolz 3.0 program profile](sources/methodus-3-profile.md) — documented client compatibility, features, nine dated builds and historical bugs.
