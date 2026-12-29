@@ -4,6 +4,8 @@ This folder is the GitHub-readable documentation layer for the AOL Progz archive
 
 ## Start Here
 
+- [Gothic Nightmares historical profile](sources/gothic-nightmares-profile.md) — catalog identity, remembered presentation and attribution boundaries.
+
 - [Rampage Toolz 2.0 historical profile](sources/rampage-2-profile.md) — version identity, attribution boundaries and unresolved fields.
 
 - [HaVoK historical profile](sources/havok-profile.md) — retrospective release chronology, artwork attribution and unresolved catalog identity.
